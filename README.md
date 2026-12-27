@@ -3,9 +3,9 @@
 
 - 🔭 I’m currently working on [WingsDialogs](https://github.com/harshangvirani/WingsDialogs)
 
-- 🌱 I’m currently learning **Jetpack Compose**
+- 🌱 I’m currently working on **Jetpack Compose / Flutter  /  React JS / React Native**
 
-- 💬 Ask me about **Android,Java & Kotlin**
+- 💬 Ask me about **Android,Java & Kotlin, Node js, Flutter, React js, React Native**
 
 - 📫 How to reach me **harshnag.008@gmail.com**
 
